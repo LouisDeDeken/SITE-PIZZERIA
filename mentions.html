@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentions Légales - Crazzy Pizza</title>
+    <link rel="icon" type="images/png" href="images-videos/logo.avif" />
+    <meta name="description" content="Mentions légales de la pizzeria " />
+
+    <link rel="stylesheet" href="stylementions.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="Acceuil">
+
+                <img src="images-videos/logo.avif" alt="Logo de la Pizzeria" class="logo">
+                <span>Restaurent - Crazzy Pizza - Gembloux</span>
+
+            </a>
+            <nav>
+                <ul>
+
+                    <li><a href="index.html#accueil">Acceuil</a></li>
+                    <li><a href="index.html#carte">Carte</a></li>
+                    <li><a href="index.html#galerie">Galerie</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section container">
+        <h1>Mentions Légales</h1>
+
+        <h2>Editeur du site</h2>
+        <p>Pizzeria XYZ<br>
+            Chaussée de Namur 111<br>
+            5030 Gembloux<br>
+            Belgique
+        </p>
+
+        <h2>Hébergement</h2>
+        <p>Le contenu (textes, images, vidéos) présent sur ce site est protégé par le droit d’auteur.
+            Toute reproduction ou réutilisation sans autorisation est interdite.
+        </p>
+
+        <h2>Responsabilité</h2>
+        <p>La Pizzeria met tout en oeuvre pour fournir des informations exactes mais ne peut être tenue responsable en
+            cas d’erreurs ou d’indisponibilité du site.
+        </p>
+    </main>
+
+    <footer>
+        <div class="container row">
+
+            <div>
+                <p><strong>Crazzy Pizza - Gembloux</strong> © <span id="year"></span></p>
+            </div>
+            <div>
+                <p><a class="ghost" href="index.html#carte">Carte</a></p>
+            </div>
+            <div>
+                <p><a class="ghost" href="mentions.html">Mentions légales</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

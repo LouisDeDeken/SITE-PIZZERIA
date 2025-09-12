@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Crazzy Pizza - Gembloux</title>
+    <link rel="icon" type="images/png" href="images-videos/logo.avif" />
+    <meta name="description" content="Pizzeria italienne — sur place & à emporter. Pizzas, pâtes, viandes, desserts." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styleindex.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="Accueil">
+                <img src="images-videos/logo.avif" alt="Logo de la Pizzeria" class="logo">
+                <span>Restaurent - Crazzy Pizza - Gembloux</span>
+            </a>
+            <nav>
+                <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span></button>
+                <ul id="menu">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#carte">Carte</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="connexion.html">Compte</a></li>
+                </ul>
+            </nav>
+            <a class="cta" href="tel:+32081600628"><i class="fa-solid fa-phone"></i> Commander</a>
+        </div>
+    </header>
+
+    <section id="accueil" class="hero" aria-label="Présentation">
+        <video id="heroVideo" autoplay muted loop playsinline poster="poster.jpg">
+            <source src="images-videos/video-presentation.mp4" type="video/mp4" />
+            Votre navigateur ne supporte pas la vidéo HTML5
+        </video>
+        <input type="range" id="volumeControl" class="volume-control" min="0" max="1" step="0.05" value="0">
+
+        <div class="overlay" aria-hidden="true"></div>
+        <div class="content container">
+            <div>
+                <h1>Pizza au feu de bois - sur place & à emporter</h1>
+                <p>Ingrédients frais, pâte maison, service rapide.</p>
+            <div class="actions">
+
+                <a class="cta" href="#carte">Voir la carte</a>
+
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo container" aria-label="Promotion">
+        <div class="card">
+            <span class="badge">PROMO</span>
+            <p style="margin:0">Commandez 2 pizzas, la 3e à -50% (à emporter uniquement)</p><br>
+            <a class="ghost" href="#contact">En savoir plus</a>
+        </div>
+    </section>
+
+    <section id="carte" class="section container" aria-label="Carte">
+        <h2>La carte</h2>
+
+        <div class="search-container">
+
+            <input type="text" id="search" placeholder="Rechercher un plat...">
+            <p id="no-results" style="display:none; text-align:center; margin-top:20px; color:#fff;">Aucun plat trouvé 😔</p>
+
+
+        </div>
+
+
+        <div class="tabs" role="tablist" aria-label="Catégories de la carte">
+            <button class="tab" role="tab" aria-selected="true" data-target="pizza">Pizzas au feu de bois</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="supplements">Suppléments des
+                pizzas</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="pates">Pâtes</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="viandes">Viandes</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="salades">Salades</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="accompagnements">Accompagnements</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="boissons">Boissons</button>
+            <button class="tab" role="tab" aria-selected="false" data-target="desserts">Desserts maisons</button>
+        </div>
+
+        <div id="pizza" class="panel" role="tabpanel">
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Margherita</h3>
+                        <p>Tomates, mozzarella</p>
+                    </div>
+                    <div class="price">11,50</div>
+                    <button class="cta size-toggle" data-classic="11.50" data-large="16.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="11.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Bolognaise</h3>
+                        <p></p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="18.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Chorizo</h3>
+                        <p>Salami Piquant</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="18.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Chipolla</h3>
+                        <p>Oignons</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta size-toggle" data-classic="12.50" data-large="16.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="12.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Napoli</h3>
+                        <p>Anchois, Câpres</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta size-toggle" data-classic="12.50" data-large="17.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="12.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Parma</h3>
+                        <p>Jambon de Parme</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="18.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Parmiggiana</h3>
+                        <p>Aubergines, Poivrons, Parmesan</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta size-toggle" data-classic="12.50" data-large="17.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="12.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salame</h3>
+                        <p>Salami</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta size-toggle" data-classic="12.50" data-large="17.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="12.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Prosciutto</h3>
+                        <p>Jambon</p>
+                    </div>
+                    <div class="price">13,00</div>
+                    <button class="cta size-toggle" data-classic="13.00" data-large="17.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Regina</h3>
+                        <p>Jambon, Champignons</p>
+                    </div>
+                    <div class="price">13,50</div>
+                    <button class="cta size-toggle" data-classic="13.50" data-large="18.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Hawaï</h3>
+                        <p>Jambon, Ananas</p>
+                    </div>
+                    <div class="price">13,50</div>
+                    <button class="cta size-toggle" data-classic="13.50" data-large="18.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Grecque</h3>
+                        <p>Feta, Feuilles de Vigne, Tomates Fraîches, Olives Noires</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Exotique</h3>
+                        <p>Poulet, Ananas</p>
+                    </div>
+                    <div class="price">13,50</div>
+                    <button class="cta size-toggle" data-classic="13.50" data-large="19.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Tartiflette</h3>
+                        <p>Reblochon, Pommes de Terre, Lardons, Oignons</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta size-toggle" data-classic="15.00" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="15.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Mexicaine/h3>
+                        <p>Poulet, Maïs, Poivrons, Oeufs</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="20.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>India</h3>
+                        <p>Poulet, Sauce Curry, Oignons, oeufs</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Merguez</h3>
+                        <p>Merguez, Feta</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Kebab</h3>
+                        <p>Viande Kebab Halal Epicée, Sauce Ail, Oignons</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta size-toggle" data-classic="15.00" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="15.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Crazy</h3>
+                        <p>Champignons, Pancetta, Roquette, Crème Balsamique</p>
+                    </div>
+                    <div class="price">16,00</div>
+                    <button class="cta size-toggle" data-classic="16.50" data-large="22.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="16.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Barbecue</h3>
+                        <p>OIgnons, Lardons, Sauce Barbecue</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta size-toggle" data-classic="15.00" data-large="20.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="15.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Campagnarde</h3>
+                        <p>Fromage de Chèvre, Lardons</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="20.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Vesuvio</h3>
+                        <p>Lardons, Viande Hachée, Oeuf Soleil</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Cantadina</h3>
+                        <p>Jambon de Parme, Gorgonzola</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta size-toggle" data-classic="14.50" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Capricciosa</h3>
+                        <p>Jambon, Champignons, Oeufs</p>
+                    </div>
+                    <div class="price">13,00</div>
+                    <button class="cta size-toggle" data-classic="13.00" data-large="19.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Quattro Venti</h3>
+                        <p>Jambon, Champignons, Artichauts, Olives</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="20.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Quattro Fromaggi</h3>
+                        <p>Mozzarella, Gorgonzola, Taleggio, Parmesan</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="19.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Diavola</h3>
+                        <p>Poivrons, Origan, Piments Doux</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta size-toggle" data-classic="12.50" data-large="17.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="12.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Arlecchina</h3>
+                        <p>Saumon Fumé, Epinards, Gorgonzola</p>
+                    </div>
+                    <div class="price">16,00</div>
+                    <button class="cta size-toggle" data-classic="16.00" data-large="22.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="16.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Végétarienne</h3>
+                        <p>Aubergines, Champignons, Oignons, Poivrons, Artichauts</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="20.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Maredsous</h3>
+                        <p>Maredsous</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="19.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Al Salmone</h3>
+                        <p>Saumon Fumé, Oignons</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta size-toggle" data-classic="15.00" data-large="21.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="15.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Al Tonno</h3>
+                        <p>Thon, Câpres</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta size-toggle" data-classic="14.00" data-large="19.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="14.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Scampis</h3>
+                        <p>Scampis, Tomates Fraîches, Ail</p>
+                    </div>
+                    <div class="price">15,50</div>
+                    <button class="cta size-toggle" data-classic="15.50" data-large="21.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="15.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Sciliana</h3>
+                        <p>Anchois, Poivrons, Olives</p>
+                    </div>
+                    <div class="price">13,00</div>
+                    <button class="cta size-toggle" data-classic="13.00" data-large="18.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="13.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pescatore</h3>
+                        <p>Fruits de Mer, Ail</p>
+                    </div>
+                    <div class="price">16,00</div>
+                    <button class="cta size-toggle" data-classic="16.00" data-large="22.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Margherita" data-price="16.00">🛒 Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="supplements" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Supplément</h3>
+                        <p>Ail, Miel, Câpres, Crème Balsamique</p>
+                    </div>
+                    <div class="price">1,00</div>
+                    <button class="cta size-toggle" data-classic="1.00" data-large="1.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément" data-price="1.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 2</h3>
+                        <p>Oeuf Dur, Oeuf Soleil, Anchois, Olives</p>
+                    </div>
+                    <div class="price">1,00</div>
+                    <button class="cta size-toggle" data-classic="1.00" data-large="1.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 2" data-price="1.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 3</h3>
+                        <p>Epinards, Champignons, Tomates Fraîches, Artichauts, Aubergines, Oignons, Pouvrons, Maïs,
+                            Ananas, Roquette</p>
+                    </div>
+                    <div class="price">2,00</div>
+                    <button class="cta size-toggle" data-classic="2.00" data-large="3.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 3" data-price="2.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 4</h3>
+                        <p>Mozzarellan, Parmesan Râpé ou Copeaux, Feta, Fromage de Chèvre, Gorgonzola, Maredsous,
+                            Feuilles de vignes</p>
+                    </div>
+                    <div class="price">2,50</div>
+                    <button class="cta size-toggle" data-classic="2.50" data-large="3.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 4" data-price="2.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 5</h3>
+                        <p>Jambon, Pancetta, Salami, Chorizo, Lardons</p>
+                    </div>
+                    <div class="price">2,50</div>
+                    <button class="cta size-toggle" data-classic="2.50" data-large="3.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 5" data-price="2.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 6</h3>
+                        <p>Bolognaise, Poulet, Merguez, Viande Kebab, Viande Hachée</p>
+                    </div>
+                    <div class="price">3,00</div>
+                    <button class="cta size-toggle" data-classic="3.00" data-large="4.00">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 6" data-price="3.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Supplément 7</h3>
+                        <p>Saumon Fumé, Fruits de Mer, Jambon de Parme, Scampis, Thon</p>
+                    </div>
+                    <div class="price">3,50</div>
+                    <button class="cta size-toggle" data-classic="3.50" data-large="4.50">Large</button>
+                    <button class="cta add-to-cart" data-name="Supplément 7" data-price="3.50">🛒 Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="pates" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Pates</h3>
+                        <p>Arrabiata // Bolognaise // Carbonara // 4 Fromages // Jambon Crème // Jambon Tomate-Crème //
+                            Campagnarde // Pesto Vert-Crème</p>
+                        <p>➜ Campagnarde : Lardons, Chèvre, Tomate-Crème</p>
+                    </div>
+                    <div class="price">13,50</div>
+                    <button class="cta add-to-cart" data-name="Pates" data-price="13.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pates Scampis</h3>
+                        <p>Scampis // Scampis Tartufata</p>
+                        <p>➜ Scampis : Tomate, Ail | Tartufata : Crème de Truffe, Champignons</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta add-to-cart" data-name="Pates Scampis" data-price="15.00">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pates Farcies</h3>
+                        <p>Lasagne Bolognaise // Cannelloni Ricotta-Epinards</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Pates Farcies" data-price="14.50">🛒 Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pates Farcies</h3>
+                        <p>Tortellini</p>
+                        <p>➜ Tortellini : Ricotta-Epinards (ail, tomate, basilic) // Saumon // Bolognaise // 4 Fromages
+                            // Jambon, Crème // Jambon, Tomate-Crème</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta add-to-cart" data-name="Pates Farcies" data-price="14.00">🛒 Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="viandes" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Cordon Bleu Maison - Sauce Archiduc</h3>
+                        <p>Champignons Crème</p>
+                    </div>
+                    <div class="price">18,50</div>
+                    <button class="cta add-to-cart" data-name="Cordon Bleu Maison" data-price="18.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Escalope Valdostana</h3>
+                        <p>Pannée, Gratinée, Jambon, Sauce Tomate-Crème</p>
+                    </div>
+                    <div class="price">17,50</div>
+                    <button class="cta add-to-cart" data-name="Escalope Valdostana" data-price="17.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Escalope Della Mamma</h3>
+                        <p>Pannée, Gratinée, Lardons, Sauce Tomate</p>
+                    </div>
+                    <div class="price">18,50</div>
+                    <button class="cta add-to-cart" data-name="Escalope Della Mamma" data-price="18.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Escalope Mexicaine</h3>
+                        <p>Pannée, Gratinée, Poivrons, Sauce Tomate-Crème Piquante</p>
+                    </div>
+                    <div class="price">19,00</div>
+                    <button class="cta add-to-cart" data-name="Escalope Mexicaine" data-price="19.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Ossobuco Maison du Chef</h3>
+                        <p></p>
+                    </div>
+                    <div class="price">23,00</div>
+                    <button class="cta add-to-cart" data-name="Ossobuco Maison" data-price="23.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Boulettes Maison Sauce Napoli</h3>
+                        <p></p>
+                    </div>
+                    <div class="price">17,00</div>
+                    <button class="cta add-to-cart" data-name="Boulettes Maison" data-price="17.00">🛒
+                        Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="salades" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Salade Grecque</h3>
+                        <p>Tomates, Concombre, Oignons, Olives, feuilles de vigne, Feta</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Grecque" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salade Niçoise</h3>
+                        <p>Tomates, Concombre, Thon, Anchois, Oignons, Haricots Verts, Oeufs Dur, Olives</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Niçoise" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salade Hawaï</h3>
+                        <p>Tomates, Concombre, Poulet, Maïsn Ananas, Dés de Fromage</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Hawaï" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salade Nordique</h3>
+                        <p>Tomates, Concombre, Saumon Fumé, Oeufs de Lompes, Crevettes, Oeuf Dur, Oignons Rouges</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Nordique" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salade Parisienne</h3>
+                        <p>Tomates, Concombre, Dés de Poulet, Oeufs Dur, Dés de Fromage, Maïs, Vinaigre de Framboise</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Parisienne" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Salade Toscanne</h3>
+                        <p>Tomates, Concombre, Jambon de Parme, Olives, Mozzarella, Parmesan</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Salade Toscanne" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="accompagnements" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Petits Pains à l'Ail et Mozzarella Gratinés au Four</h3>
+                        <p>4 pcs</p>
+                    </div>
+                    <div class="price">4,50</div>
+                    <button class="cta add-to-cart" data-name="Pains a l'Ail" data-price="4.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Petits Pains à l'Ail et Mozzarella Gratinés au Four Avec Lardons</h3>
+                        <p>4 pcs</p>
+                    </div>
+                    <div class="price">6,00</div>
+                    <button class="cta add-to-cart" data-name="Pains a l'Ail + Lardons" data-price="4.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Chicken Nuggets</h3>
+                        <p>6 pcs</p>
+                    </div>
+                    <div class="price">5,00</div>
+                    <button class="cta add-to-cart" data-name="Nuggets X6" data-price="5.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Chicken Nuggets</h3>
+                        <p>10 pcs</p>
+                    </div>
+                    <div class="price">7,00</div>
+                    <button class="cta add-to-cart" data-name="Nuggets X10" data-price="7.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pilons de Poulet</h3>
+                        <p>6 pcs</p>
+                    </div>
+                    <div class="price">8,50</div>
+                    <button class="cta add-to-cart" data-name="Pilons X6" data-price="8.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Pilons de Poulet</h3>
+                        <p>10 pcs</p>
+                    </div>
+                    <div class="price">12,50</div>
+                    <button class="cta add-to-cart" data-name="Pilons X10" data-price="12.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Scampis Ail</h3>
+                        <p>+ Pain</p>
+                    </div>
+                    <div class="price">13,50</div>
+                    <button class="cta add-to-cart" data-name="Scampis Ail Doux" data-price="13.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Scampis Diavola</h3>
+                        <p>Tomate-Crème Piquante + Pain</p>
+                    </div>
+                    <div class="price">14,50</div>
+                    <button class="cta add-to-cart" data-name="Scampis Diavola" data-price="14.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Fondue au Fromage Parmesan</h3>
+                        <p>2 pcs</p>
+                    </div>
+                    <div class="price">12,00</div>
+                    <button class="cta add-to-cart" data-name="Fondue Fromage" data-price="12.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Croquette de Crevettes</h3>
+                        <p>2 pcs</p>
+                    </div>
+                    <div class="price">14,00</div>
+                    <button class="cta add-to-cart" data-name="Croquette Crevettes" data-price="14.00">🛒
+                        Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="boissons" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Soft // Soda</h3>
+                        <p>33cl</p>
+                    </div>
+                    <div class="price">2,50</div>
+                    <button class="cta add-to-cart" data-name="Soft // Soda (33cl)" data-price="2.50">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Bière Jupilet</h3>
+                        <p>33cl</p>
+                    </div>
+                    <div class="price">3,00</div>
+                    <button class="cta add-to-cart" data-name="Jupiler (33cl)" data-price="3.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Vin Sélection Maison (Rouge // Blanc // Rosé)</h3>
+                        <p>75cl</p>
+                    </div>
+                    <div class="price">15,00</div>
+                    <button class="cta add-to-cart" data-name="Vin (75cl)" data-price="15.00">🛒
+                        Ajouter</button>
+                </article>
+            </div>
+        </div>
+
+        <div id="desserts" class="panel" role="tabpanel" hidden>
+            <div class="grid">
+                <article class="item">
+                    <div>
+                        <h3>Mousse au Chocolat</h3>
+                        <p>Classique</p>
+                    </div>
+                    <div class="price">6,00</div>
+                    <button class="cta add-to-cart" data-name="Mousse Chocolat" data-price="6.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Tiramisu</h3>
+                        <p>Classique</p>
+                    </div>
+                    <div class="price">6,00</div>
+                    <button class="cta add-to-cart" data-name="Tiramisu" data-price="6.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Semi Fredo au Grand Marnier</h3>
+                        <p>Glacé</p>
+                    </div>
+                    <div class="price">7,00</div>
+                    <button class="cta add-to-cart" data-name="Tiramisu" data-price="7.00">🛒
+                        Ajouter</button>
+                </article>
+                <article class="item">
+                    <div>
+                        <h3>Tiramisu</h3>
+                        <p>Glacé</p>
+                    </div>
+                    <div class="price">7,00</div>
+                    <button class="cta add-to-cart" data-name="Tiramisu Glacé" data-price="7.00">🛒
+                        Ajouter</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="panier" class="section container">
+
+        <h2>Votre panier</h2>
+        <ul id="cart-items"></ul>
+        <p>Total : <span id="cart-total">0€</span></p>
+        <a id="checkout" class="cta" href="#">Commander</a>
+        
+    </section>
+
+    <section id="galerie" class="section container">
+        <h2>Ambiance</h2>
+        <div class="gallery">
+            <img src="images-videos/bar.avif" alt="Bar">
+            <img src="images-videos/salle.avif" alt="Salle conviviale">
+            <img src="images-videos/cuisine.avif" alt="cuisine">
+        </div>
+    </section>
+
+    <section id="galerie-spec" class="section container">
+        <h2>Spécialités</h2>
+        <div class="gallery">
+            <img src="images-videos/tartare.avif" alt="Tartare">
+            <img src="images-videos/carpaccio.avif" alt="Carpaccio">
+            <img src="images-videos/pates.avif" alt="Pâtes">
+        </div>
+    </section>
+
+    <section id="contact" class="section container">
+        <h2>Infos & Contact</h2>
+        <div class="contact">
+            <div class="card">
+                <p><i class="fa-solid fa-map-pin"></i><strong> Adresse</strong><br> Chaussée de Namur 111, 5030 Gembloux
+                </p>
+                <p><i class="fa-solid fa-clock"></i><strong> Horaires</strong><br> Mar-Ven 12h-14h & 18h-21h30</p>
+                <p><i class="fa-solid fa-phone"></i><strong> Téléphone</strong><br> <a class="cta"
+                        href="tel:+32081600628">+32 081 600 628</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container row">
+            <div>
+                <p><strong>Crazzy Pizza - Gembloux</strong> © <span id="year"></span></p>
+            </div>
+            <div>
+                <p><a class="ghost" href="#carte">Carte</a></p>
+            </div>
+            <div>
+                <p><a class="ghost" href="mentions.html">Mentions légales</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Année dynamique
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menu burger
+        const burger = document.getElementById('burger');
+        const menu = document.getElementById('menu');
+        if (burger && menu) {
+            burger.addEventListener('click', () => menu.classList.toggle('open'));
+        }
+
+        // Tabs carte
+        const tabs = document.querySelectorAll('.tab');
+        const panels = document.querySelectorAll('.panel');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+                panels.forEach(p => p.hidden = true);
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById(tab.dataset.target)?.removeAttribute('hidden');
+            });
+        });
+
+        // Smooth scroll
+        const links = document.querySelectorAll('a[href^="#"]');
+        links.forEach(link => {
+            link.addEventListener('click', e => {
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    menu?.classList.remove('open');
+                }
+            });
+        });
+
+        // Panier
+        const cart = [];
+        const cartItems = document.getElementById("cart-items");
+        const cartTotal = document.getElementById("cart-total");
+        const checkout = document.getElementById("checkout");
+
+        document.querySelectorAll(".add-to-cart").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const name = btn.dataset.name;
+                const price = parseFloat(btn.dataset.price);
+                cart.push({ name, price });
+                updateCart();
+            });
+        });
+
+        function updateCart() {
+            cartItems.innerHTML = "";
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price;
+
+                const li = document.createElement("li");
+                li.textContent = `${item.name} - ${item.price.toFixed(2)}€ `;
+
+                const removeBtn = document.createElement("button");
+                removeBtn.className = "remove-item";
+                removeBtn.textContent = "❌";
+                removeBtn.addEventListener("click", () => {
+                    cart.splice(index, 1);
+                    updateCart();
+                });
+
+                li.appendChild(removeBtn);
+                cartItems.appendChild(li);
+            });
+
+            cartTotal.textContent = total.toFixed(2) + "€";
+        }
+
+        checkout.addEventListener("click", e => {
+            e.preventDefault();
+            if (cart.length === 0) {
+                alert("Votre panier est vide !");
+                return;
+            }
+            let message = "Bonjour, je souhaite commander :%0D%0A";
+            cart.forEach(item => {
+                message += `- ${item.name} : ${item.price.toFixed(2)}€%0D%0A`;
+            });
+            message += `%0D%0ATotal : ${cart.reduce((a, b) => a + b.price, 0).toFixed(2)}€`;
+            window.location.href = `mailto:crazzy.pizza@email.com?subject=Commande&body=${message}`;
+        });
+
+        const video = document.getElementById('heroVideo');
+        const volumeControl = document.getElementById('volumeControl');
+        if (video && volumeControl) {
+
+            volumeControl.addEventListener('input', () => {
+
+                video.volume = volumeControl.value;
+                video.muted = video.volume === 0;
+
+            });
+        }
+
+        const searchInput = document.getElementById('search');
+        const noResults = document.getElementById('no-results');
+
+        searchInput.addEventListener('input', () => {
+            const query = searchInput.value.toLowerCase();
+            let anyFound = false;
+
+            // toutes les grilles de toutes les catégories
+            const grids = document.querySelectorAll('#carte .grid');
+            grids.forEach(grid => {
+                const items = grid.querySelectorAll('.item');
+                items.forEach(item => {
+                    const name = item.querySelector('h3').textContent.toLowerCase();
+                    const desc = item.querySelector('p')?.textContent.toLowerCase() || '';
+
+                    if (name.includes(query) || desc.includes(query)) {
+                        item.style.display = 'grid';
+                        anyFound = true;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+
+            noResults.style.display = anyFound ? 'none' : 'block';
+        });
+
+        document.querySelectorAll(".size-toggle").forEach(button => {
+            button.addEventListener("click", () => {
+                const item = button.closest(".item");
+                const priceDiv = item.querySelector(".price");
+                const addButton = item.querySelector(".add-to-cart");
+
+                if(button.dataset.size === "large"){
+                    priceDiv.textContent = button.dataset.classic;
+                    addButton.dataset.price = button.dataset.classic;
+                    button.dataset.size = "classic";
+                    button.textContent = "Large";
+                } else {
+                    priceDiv.textContent = button.dataset.large;
+                    addButton.dataset.price = button.dataset.large;
+                    button.dataset.size = "large";
+                    button.textContent = "Classique";
+                }
+            });
+        });
+
+    </script>
+</body>
+
+</html>
